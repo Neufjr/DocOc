@@ -1,5 +1,7 @@
 # 🐙 DocOc
 
+https://github.com/user-attachments/assets/c2574f6c-82bb-47b4-a617-5d7f46521f89
+
 **You asked for one plugin. Your task needed three.** DocOc reads every prompt, scans every plugin,
 skill, slash command, agent and MCP server you have installed, and grabs the extra ones that would help,
 like Doc Ock reaching for everything at once.
