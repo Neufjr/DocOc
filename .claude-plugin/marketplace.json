@@ -1,0 +1,14 @@
+{
+  "name": "dococ",
+  "owner": {
+    "name": "Yaz"
+  },
+  "description": "DocOc: reads every prompt and reaches for the other plugins and skills you already have installed.",
+  "plugins": [
+    {
+      "name": "dococ",
+      "source": "./",
+      "description": "Auto-routes every prompt to the other plugins and skills you already have installed."
+    }
+  ]
+}

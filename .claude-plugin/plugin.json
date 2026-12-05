@@ -1,0 +1,9 @@
+{
+  "name": "dococ",
+  "version": "0.1.0",
+  "description": "DocOc: reads every prompt, finds the other installed plugins, skills and MCP servers that would help, and asks to use them (or just uses them in auto mode).",
+  "author": { "name": "Yaz" },
+  "homepage": "https://github.com/neufjr/dococ",
+  "license": "MIT",
+  "keywords": ["router", "plugins", "skills", "mcp", "orchestration"]
+}
